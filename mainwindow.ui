@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>743</width>
+    <height>954</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Gestion des Inscriptions</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow { background-color: white }
+QLabel { font-weight: bold; color: #2f3640; }
+QLineEdit { border: 1px solid #dcdde1; border-radius: 4px; padding: 5px; background: white; }
+QTableWidget { background-color: white; border: 1px solid #dcdde1; border-radius: 4px; }</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="lblTitle">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>10</y>
+      <width>451</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel{  
+	font-size: 35px;
+}</string>
+    </property>
+    <property name="text">
+     <string>GESTION D'INSCRIPTION</string>
+    </property>
+   </widget>
+   <widget class="QWidget" name="">
+    <property name="geometry">
+     <rect>
+      <x>340</x>
+      <y>90</y>
+      <width>401</width>
+      <height>106</height>
+     </rect>
+    </property>
+    <layout class="QGridLayout" name="gridLayoutSearch">
+     <item row="1" column="1">
+      <widget class="QPushButton" name="btnCancel">
+       <property name="styleSheet">
+        <string notr="true">background-color: #e84118; color: white; font-weight: bold; border-radius: 3px; padding: 5px 15px;</string>
+       </property>
+       <property name="text">
+        <string>Cancel</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="0">
+      <widget class="QLineEdit" name="searchID">
+       <property name="styleSheet">
+        <string notr="true">QLineEdit
+{
+	color: black;
+}</string>
+       </property>
+       <property name="placeholderText">
+        <string>Search ID...</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QPushButton" name="btnOK">
+       <property name="styleSheet">
+        <string notr="true">background-color: #44bd32; color: white; font-weight: bold; border-radius: 3px; padding: 5px 15px;</string>
+       </property>
+       <property name="text">
+        <string>OK</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="0">
+      <widget class="QLineEdit" name="searchName">
+       <property name="styleSheet">
+        <string notr="true">QLineEdit
+{
+	color: black;
+}</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string>Search name...</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+   <widget class="QGroupBox" name="formGroup">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>240</y>
+      <width>521</width>
+      <height>201</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Saisie</string>
+    </property>
+    <layout class="QGridLayout" name="gridLayoutForm">
+     <item row="0" column="0">
+      <widget class="QLabel" name="label_1">
+       <property name="text">
+        <string>Name</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="0">
+      <widget class="QLabel" name="label_2">
+       <property name="text">
+        <string>ID</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QLineEdit" name="inputName">
+       <property name="styleSheet">
+        <string notr="true">QLineEdit
+{
+	color: black;
+}</string>
+       </property>
+       <property name="placeholderText">
+        <string>Type name...</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="0">
+      <widget class="QLabel" name="label_3">
+       <property name="text">
+        <string>Date</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QLineEdit" name="inputID">
+       <property name="styleSheet">
+        <string notr="true">QLineEdit
+{
+	color: black;
+}</string>
+       </property>
+       <property name="placeholderText">
+        <string>Type ID...</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="1">
+      <widget class="QDateEdit" name="inputDate">
+       <property name="calendarPopup">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="1">
+      <widget class="QPushButton" name="btnDelete">
+       <property name="styleSheet">
+        <string notr="true">background-color: #e74c3c; color: white; font-weight: bold; height: 30px; border-radius: 5px;</string>
+       </property>
+       <property name="text">
+        <string>Delete</string>
+       </property>
+      </widget>
+     </item>
+     <item row="3" column="1">
+      <widget class="QPushButton" name="btnAdd">
+       <property name="styleSheet">
+        <string notr="true">background-color: #2ecc71; color: white; font-weight: bold; height: 30px; border-radius: 5px;</string>
+       </property>
+       <property name="text">
+        <string>Add</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+   <widget class="QLabel" name="label_5">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>450</y>
+      <width>451</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Liste des personnes inscrites... (editable)</string>
+    </property>
+   </widget>
+   <widget class="QTableWidget" name="tableEditable">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>470</y>
+      <width>731</width>
+      <height>301</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QTableWidget
+{
+	color: black;
+}
+QLineEdit
+{
+	color:black;
+}</string>
+    </property>
+    <column>
+     <property name="text">
+      <string>Name</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>ID</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Date</string>
+     </property>
+    </column>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
